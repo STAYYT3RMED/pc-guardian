@@ -2,7 +2,7 @@
 
 Optimisation, sécurité et suivi de votre PC de jeu, pour Windows 10 et 11 (64 bits).
 
-**[⬇ Télécharger la dernière version](https://github.com/STAYYT3RMED/pc-guardian/releases/latest/download/PCGuardian.exe)** · [Page des versions](https://stayyt3rmed.github.io/pc-guardian/) · [Historique sur GitHub](https://github.com/STAYYT3RMED/pc-guardian/releases)
+**[⬇ Télécharger la dernière version](https://github.com/STAYYT3RMED/pc-guardian/releases/latest/download/PCGuardian.exe)** · [Page des versions](https://stayyt3rmed.github.io/pc-guardian/) · [Historique sur GitHub](https://github.com/STAYYT3RMED/pc-guardian/releases) · [Conditions d'utilisation](https://stayyt3rmed.github.io/pc-guardian/cgu.html)
 
 ## Installer
 
