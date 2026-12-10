@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC Guardian — versions et téléchargement</title>
+<style>
+  :root { --bg:#0b0e14; --card:#141923; --card2:#1a202c; --line:#232a37; --text:#e6edf3; --muted:#8b95a7; --dim:#5d6779; --accent:#38bdf8; --green:#34d399; --amber:#fbbf24; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font: 15px/1.55 "Segoe UI", system-ui, sans-serif; min-height: 100vh; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; background:
+    radial-gradient(600px 400px at 15% -10%, #38bdf833, transparent 70%), radial-gradient(500px 400px at 100% 100%, #8b5cf633, transparent 70%); }
+  main { max-width: 900px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 34px; }
+  header svg { width: 54px; height: 54px; flex: none; }
+  h1 { font-size: 30px; letter-spacing: -.4px; }
+  header p { color: var(--muted); }
+  .hero { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; padding: 26px 28px; border-radius: 20px; border: 1px solid var(--line);
+    background: linear-gradient(135deg, #38bdf81f, #34d39912 60%, transparent), var(--card); }
+  .hero small { color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; font-size: 11.5px; font-weight: 700; }
+  .hero .v { font-size: 40px; font-weight: 700; letter-spacing: -1px; }
+  .hero .meta { color: var(--muted); font-size: 13.5px; }
+  .dl { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; font-weight: 650; font-size: 15.5px; color: #04121c; text-decoration: none;
+    background: linear-gradient(180deg, #38bdf8, #0ea5e9); box-shadow: 0 10px 30px #0ea5e955; transition: transform .2s; }
+  .dl:hover { transform: translateY(-2px); }
+  .dl svg { width: 20px; height: 20px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 34px; }
+  .stat { padding: 16px 18px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+  .stat small { color: var(--muted); font-size: 12.5px; } .stat b { display: block; font-size: 24px; }
+  h2 { font-size: 19px; margin: 0 0 14px; }
+  .rel { padding: 20px 22px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); margin-bottom: 12px; }
+  .rel.latest { border-color: #34d39966; }
+  .rel .top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .rel .top b { font-size: 18px; }
+  .pill { font-size: 11.5px; font-weight: 700; padding: 2px 9px; border-radius: 10px; background: #34d39922; color: var(--green); }
+  .rel .top span.d { color: var(--muted); font-size: 13px; margin-left: auto; }
+  .rel ul { margin: 12px 0 0 20px; } .rel li { margin: 4px 0; }
+  .rel .n { color: var(--dim); font-size: 12.5px; margin-top: 10px; }
+  .help { margin-top: 34px; padding: 20px 22px; border-radius: 16px; background: var(--card2); border: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  .help b { color: var(--text); } .help li { margin: 6px 0 0 18px; }
+  .skel { height: 90px; border-radius: 16px; background: linear-gradient(90deg, var(--card) 25%, var(--card2) 50%, var(--card) 75%); background-size: 200% 100%; animation: sk 1.3s infinite; margin-bottom: 12px; }
+  @keyframes sk { to { background-position: -200% 0; } }
+  footer { margin-top: 40px; color: var(--dim); font-size: 12.5px; text-align: center; }
+  a { color: var(--accent); }
+  @media (max-width: 640px) { .hero { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+      <path d="M32 4l24 9v18c0 15-10 25-24 29C18 56 8 46 8 31V13z" fill="#0f1726" stroke="url(#g)" stroke-width="3"/><path d="M35 14L22 35h9l-3 15 13-21h-9z" fill="url(#g)"/></svg>
+    <div><h1>PC Guardian</h1><p>Optimisation, sécurité et suivi de votre PC de jeu.</p></div>
+  </header>
+
+  <section class="hero">
+    <div><small>Dernière version</small><div class="v" id="v">…</div><div class="meta" id="meta">Chargement…</div></div>
+    <a class="dl" id="dl" href="https://github.com/STAYYT3RMED/pc-guardian/releases/latest/download/PCGuardian.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>Télécharger</a>
+  </section>
+  <div class="stats">
+    <div class="stat"><small>Téléchargements au total</small><b id="total">—</b></div>
+    <div class="stat"><small>Versions publiées</small><b id="count">—</b></div>
+    <div class="stat"><small>Dernière publication</small><b id="last">—</b></div>
+  </div>
+
+  <h2>Historique des versions</h2>
+  <div id="list"><div class="skel"></div><div class="skel"></div></div>
+
+  <div class="help"><b>Installer PC Guardian</b>
+    <ul>
+      <li>Téléchargez <b>PCGuardian.exe</b> et lancez-le : rien à installer, tout tient dans ce fichier.</li>
+      <li>Windows peut afficher « Windows a protégé votre ordinateur » : cliquez sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</li>
+      <li>Ensuite, plus rien à télécharger : PC Guardian vous propose lui-même chaque nouvelle version (Réglages &gt; Mises à jour). Chaque version est signée : une version modifiée par quelqu'un d'autre serait refusée.</li>
+    </ul>
+  </div>
+  <footer>Versions publiées sur <a href="https://github.com/STAYYT3RMED/pc-guardian/releases">GitHub</a></footer>
+</main>
+<script>
+const repo = 'STAYYT3RMED/pc-guardian';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const date = s => new Date(s).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const num = n => n.toLocaleString('fr-FR');
+const exeOf = r => r.assets.find(a => a.name === 'PCGuardian.exe');
+fetch(`https://api.github.com/repos/${repo}/releases?per_page=100`).then(r => r.json()).then(list => {
+  list = list.filter(r => !r.draft && !r.prerelease);
+  if (!list.length) { document.getElementById('list').innerHTML = '<p style="color:var(--muted)">Aucune version publiée pour l\'instant.</p>'; document.getElementById('v').textContent = '—'; return; }
+  const total = list.reduce((n, r) => n + (exeOf(r)?.download_count || 0), 0), l = list[0], exe = exeOf(l);
+  document.getElementById('v').textContent = l.tag_name.replace(/^v/, '');
+  document.getElementById('meta').textContent = `Publiée le ${date(l.published_at)}${exe ? ` · ${(exe.size / 1048576).toFixed(0)} Mo · Windows 10 et 11 (64 bits)` : ''}`;
+  document.getElementById('total').textContent = num(total);
+  document.getElementById('count').textContent = list.length;
+  document.getElementById('last').textContent = date(l.published_at);
+  document.getElementById('list').innerHTML = list.map((r, i) => {
+    const notes = (r.body || '').split('\n').map(x => x.replace(/^\s*[-*•]\s*/, '').trim()).filter(Boolean);
+    return `<div class="rel ${i ? '' : 'latest'}"><div class="top"><b>${esc(r.name || r.tag_name)}</b>${i ? '' : '<span class="pill">Actuelle</span>'}<span class="d">${date(r.published_at)}</span></div>
+      <ul>${notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+      <div class="n">${num(exeOf(r)?.download_count || 0)} téléchargement(s) direct(s) de cette version</div></div>`;
+  }).join('');
+}).catch(() => { document.getElementById('meta').textContent = 'Impossible de charger la liste des versions.'; });
+</script>
+</body>
+</html>
